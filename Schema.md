@@ -34,7 +34,7 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `channel_id`      | integer | not null, indexed, unique |
+| `channel_id`      | integer | not null, indexed, foreign key|
 | `title`           | string| not null |
 | `description`      | string| not null |
 | `views`           | integer | not null |
@@ -44,19 +44,6 @@
 + channel_id references channels
 + index on `channel_id, unique: true`
 
-
-## `Stream`
-| column name       | data type | details                   |
-|:------------------|:---------:|:--------------------------|
-| `id`              | integer   | not null, primary key     |
-| `channel_id`      | integer | not null, indexed, unique |
-| `title`           | string| not null |
-| `category`      | string| not null |
-| `watching`           | integer | not null |
-| `created_at`      | datetime  | not null                  |
-| `updated_at`      | datetime  | not null                  |
-
-+ channel_id references channels
 
 ## `Follows`
 | column name       | data type | details                   |
@@ -70,5 +57,48 @@
 + channel_id references channels
 + user_id references users
 
+
+## `Stream`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `channel_id`      | integer | not null, indexed, foreign key|
+| `title`           | string| not null |
+| `category`      | string| not null |
+| `watching`           | integer | not null |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
++ channel_id references channels
++ index on `channel_id, unique: true`
+
+
+
+## `ChatRooms`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `channel_id`      | integer | not null, indexed, foreign key|
+| `chatable_id`      | integer | not null, indexed, unique |
+| `chatable_type`      | integer | not null, indexed, unique |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
++ chatrooms will reference VODs and Streams via chatable_id and chatable_type
++ channel_id references channels
++ index on `channel_id, unique: true`
+
+## `Messages`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `chatroom_id`      | integer | not null, indexed, foreign key|
+| `user_id`      | integer | not null, indexed, foreign key|
+| `contents`      | text| not null|
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
++ chatroom_id references chatrooms 
++ user_id references users
 
 
