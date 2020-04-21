@@ -18,10 +18,16 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `user_id`        | integer | not null, indexed, unique    |
+| `owner_id`        | integer | not null, indexed, foreign key|
 | `total_views`        | integer | not null   |
+| `total_followers`        | integer | not null   |
+| `live`        | boolean| not null   |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
+
++ owner_id references users
++ index on `owner_id, unique: true`
++ `status, inclusion: {in: [true, false]}`
 
 
 ## `VODs`
@@ -35,6 +41,9 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
++ channel_id references channels
++ index on `channel_id, unique: true`
+
 
 ## `Stream`
 | column name       | data type | details                   |
@@ -47,11 +56,19 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
++ channel_id references channels
 
+## `Follows`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `channel_id`      | integer | not null, indexed, unique |
+| `user_id`      | integer | not null, indexed, unique |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 
-
-
-
++ channel_id references channels
++ user_id references users
 
 
 
