@@ -2,4 +2,4 @@ Welcome to the Fidget.tv wiki!
 
 [Schema](https://github.com/ccoombsesmail/Fidget/wiki/Schema)
 
-[Sample State](https://github.com/ccoombsesmail/Fidget/wiki/Schema)
+[Sample State](https://github.com/ccoombsesmail/Fidget/wiki/Sample-State)
