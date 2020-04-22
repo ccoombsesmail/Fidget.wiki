@@ -36,7 +36,7 @@
 | `id`              | integer   | not null, primary key     |
 | `channel_id`      | integer | not null, indexed, foreign key|
 | `title`           | string| not null |
-| `description`      | string| not null |
+| `game`      | string| not null |
 | `views`           | integer | not null |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
