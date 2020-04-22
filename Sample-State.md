@@ -131,6 +131,7 @@
                 userId: 2,
                 username: 'Charles'
                 contents: 'Hi Walker',
+                timeStamp: '11:23:12'
             }
 
             2: { 
@@ -139,6 +140,7 @@
                 userId: 1,
                 username: 'Charles'
                 contents: 'I wonder if Walker will read this?'
+                timeStamp: '11:23:14'
             }
 
             3: { 
@@ -147,6 +149,8 @@
                 userId: 1,
                 username: 'Charles'
                 contents: 'idk, I'm talking to myself'
+                timeStamp: '12:23:12'
+
             }
         }
       
