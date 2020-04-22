@@ -1,6 +1,6 @@
 # Database Schema
 
-## `Users`
+## `users`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -14,7 +14,7 @@
 + index on `session_token, unique: true`
 
 
-## `Channels`
+## `channels`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -31,7 +31,7 @@
 + `status, inclusion: {in: [true, false]}`
 
 
-## `VODs`
+## `vods`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -47,7 +47,7 @@
 + index on `channel_id, unique: true`
 
 
-## `Follows`
+## `follows`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -60,7 +60,7 @@
 + user_id references users
 
 
-## `Stream`
+## `streams`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -76,7 +76,7 @@
 
 
 
-## `ChatRooms`
+## `chat_rooms`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -90,7 +90,7 @@
 + channel_id references channels
 + index on `channel_id, unique: true`
 
-## `Messages`
+## `messages`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
