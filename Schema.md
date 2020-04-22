@@ -67,6 +67,7 @@
 | `channel_id`      | integer | not null, indexed, foreign key|
 | `title`           | string| not null |
 | `category`      | string| not null |
+| `game`      | string| not null |
 | `watching`           | integer | not null |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
