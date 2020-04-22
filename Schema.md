@@ -21,6 +21,7 @@
 | `owner_id`        | integer | not null, indexed, foreign key|
 | `total_views`        | integer | not null   |
 | `total_followers`        | integer | not null   |
+| `channel_logo`        | string | not null   |
 | `live`        | boolean| not null   |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
