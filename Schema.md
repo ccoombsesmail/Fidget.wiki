@@ -26,7 +26,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ owner_id references users
++ `owner_id` references `users`
 + index on `owner_id, unique: true`
 + `status, inclusion: {in: [true, false]}`
 
@@ -43,7 +43,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ channel_id references channels
++ `channel_id` references `channels`
 + index on `channel_id, unique: true`
 
 
@@ -56,8 +56,10 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ channel_id references channels
-+ user_id references users
++ `channel_id` references `channels`
++ `user_id` references `users`
++ index on [:channel_id, user_id], unique: true
+
 
 
 ## `streams`
@@ -72,8 +74,9 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ channel_id references channels
++ `channel_id` references `channels`
 + index on `channel_id, unique: true`
+
 
 
 
@@ -87,9 +90,9 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ chatrooms will reference VODs and Streams via chatable_id and chatable_type
-+ channel_id references channels
-+ index on `channel_id, unique: true`
++ `chatrooms` will reference `vods` and `streams` via `chatable_id` and `chatable_type`
++ `channel_id` references `channels`
++ index on [:channel_id, :chatable_id, :chatable_type], unique: true
 
 ## `messages`
 | column name       | data type | details                   |
@@ -101,7 +104,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ chatroom_id references chatrooms 
-+ user_id references users
++ `chatroom_id` references `chatrooms` 
++ `user_id` references `users`
 
 
