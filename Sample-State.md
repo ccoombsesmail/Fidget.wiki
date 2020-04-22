@@ -23,7 +23,7 @@
                 ownerId : 2,
                 totalViews: 9001,
                 totalFollower: 100000,
-                channelLogo: 'images/channelLogo2'
+                channelLogo: 'images/channelLogo2',
                 live: true
 
             }
@@ -32,7 +32,7 @@
                 ownerId : 1,
                 totalViews: 9002,
                 totalFollower: 100001,
-                channelLogo: 'images/channelLogo1'
+                channelLogo: 'images/channelLogo1',
                 live: false
 
             }
@@ -103,7 +103,10 @@
                 id: 1,
                 channelId: 2,
                 chatableId: 3,
-                chatableType: vod 
+                chatableType: vod,
+                messages: [32, 33, 45, 50],
+                userIds: [1, 23, 2,4,5]
+
             }
 
             
@@ -112,6 +115,9 @@
                 channelId: 2,
                 chatableId: 1,
                 chatableType: stream 
+                messagesIds: [99, 103, 107, 113],
+                usersIDs: [1,3,4,7]
+
             }
 
 
@@ -123,13 +129,15 @@
                 id: 1,
                 chatRoomId: 1,
                 userId: 2,
-                contents: 'Hi Walker'
+                username: 'Charles'
+                contents: 'Hi Walker',
             }
 
             2: { 
                 id: 2,
                 chatRoomId: 1,
                 userId: 1,
+                username: 'Charles'
                 contents: 'I wonder if Walker will read this?'
             }
 
@@ -137,7 +145,8 @@
                 id: 3,
                 chatRoomId: 1,
                 userId: 1,
-                contents: 'idk'
+                username: 'Charles'
+                contents: 'idk, I'm talking to myself'
             }
         }
       
