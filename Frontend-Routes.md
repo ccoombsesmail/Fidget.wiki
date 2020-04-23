@@ -7,6 +7,8 @@ Component Tree:
     + (main component goes here)
 
 
+Routes: 
+
 + `/`
   + `LiveStreams`
   + `Catagories`
