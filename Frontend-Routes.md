@@ -49,6 +49,6 @@ Routes:
 + `/directory`
      + `CatagoriesIndexComponent`
           + `CatagoryItemComponent`
- + `/directory/all`
+ + `/directory/livechannels`
      + `LiveChannelsComponent`
           + `ChannelItemComponent`
