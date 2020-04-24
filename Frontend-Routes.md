@@ -3,6 +3,8 @@ Component Tree:
 + `Root`
   + `App`
     + `NavBar`
+         + `SearchBarComponent`
+         + `GreetingLoginComponent`
     + `SideBar`
     + (main component goes here)
 
@@ -32,9 +34,9 @@ Routes:
 + `/:channelName/videos`
     + `ChannelNavComponent`
     + `VideosIndexComponent`
-        + `ChatRoomComponent`
-            + `MessageFormComponent`
-            + `MessageComponent`
+    + `ChatRoomComponent`
+       + `MessageFormComponent`
+       + `MessageComponent`
 
 + `/:channelName/videos/:videoId`
     + `ChannelNavComponent`
@@ -42,3 +44,11 @@ Routes:
     + `ChatRoomComponent`
         + `MessageFormComponent`
         + `MessageComponent`
+
+
++ `/directory`
+     + `CatagoriesIndexComponent`
+          + `CatagoryItemComponent`
+ + `/directory/all`
+     + `LiveChannelsComponent`
+          + `ChannelItemComponent`
