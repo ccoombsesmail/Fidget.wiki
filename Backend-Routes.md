@@ -12,7 +12,7 @@
 + `DELETE /api/session` - log out
 
 ### `channels`
-+ `GET /api/channels` - returns all channels for channel search feature (filtering based on user input using regex)
++ `GET /api/channels` - returns channels filtered by category or based on user input using for search bar feature
 + `GET /api/channels/:channel_id` - returns specific channel information
 + `POST /api/channels/` - create channel
 + `DELETE/api/channels/:channel_id` - delete channel
