@@ -45,10 +45,18 @@ Routes:
         + `MessageFormComponent`
         + `MessageComponent`
 
-
 + `/directory`
      + `CatagoriesIndexComponent`
           + `CatagoryItemComponent`
  + `/directory/livechannels`
      + `LiveChannelsComponent`
           + `ChannelItemComponent`
+
+
++ `/directory/game/:game_name/livechannels`
+   + `LiveChannelsComponent`
+          + `ChannelItemComponent`
+
++ `/directory/game/:game_name/videos/all`
+   + `VideoIndexComponent`
+          + `VideoItemComponent`
