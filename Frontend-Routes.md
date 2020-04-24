@@ -4,7 +4,7 @@ Component Tree:
   + `App`
     + `NavBar`
          + `SearchBarComponent`
-         + `GreetingLoginComponent`
+         + `GreetingComponent`
     + `SideBar`
     + (main component goes here)
 
