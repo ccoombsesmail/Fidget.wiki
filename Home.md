@@ -6,5 +6,6 @@ Welcome to the Fidget.tv wiki!
 
 [Frontend Routes](https://github.com/ccoombsesmail/Fidget/wiki/Frontend-Routes)
 
+[Backend Routes](https://github.com/ccoombsesmail/Fidget/wiki/Backend-Routes)
 
 [MVP List](https://github.com/ccoombsesmail/Fidget/wiki/MVP-List)
