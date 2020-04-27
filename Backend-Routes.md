@@ -12,17 +12,15 @@
 + `DELETE /api/session` - log out
 
 ### `channels`
-+ `GET /api/channels` - returns channels filtered by category or based on user input using for search bar feature
++ `GET /api/channels` - returns channels filtered by category or based on user input using the search bar feature
 + `GET /api/channels/:channel_id` - returns specific channel information
-+ `POST /api/channels/` - create channel
-+ `DELETE/api/channels/:channel_id` - delete channel
 
 ### `vods`
 
 + `GET /api/vods` - gets relevant vods (filter by channelId)
 + `GET /api/vods/:vod_id` - get specific vod
 + `POST /api/vods/` - upload vod
-+ `DELETE/api/vods/:vod_id` - deletevod
++ `DELETE/api/vods/:vod_id` - delete a vod
 
 
 ### `follows`
@@ -41,7 +39,7 @@
 
 + `POST /api/chatroom/` - create a chat room for a vod or stream
 + `GET /api/chatroom/:chat_room_id` - get chat room details when viewing a video/stream
-+ `DELETE /api/chatroom/:chat_room_id` - delete a chat room after ending stream
++ `DELETE /api/chatroom/:chat_room_id` - delete a chat room after ending stream  note:may not be necessary
 
 ### `messages`
 
