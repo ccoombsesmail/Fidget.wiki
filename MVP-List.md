@@ -10,25 +10,26 @@ Fidget is a Twitch clone allowing users to live stream gaming or whatever they w
   + Users can't use certain features without logging in (chatting, following, streaming)
 note: preventing use of features will be added when those feature are implemented. The 1 day's time includes this.
 
-### 3. Dashboard and Channel Creation (04/29/2020, 1 day)
-  + Logged in users have access to a personal dashboard page
-  + Logged in users can create a new channel
+### 3. Real-time group chat rooms (03/30/2020, 2 days)
+  + Logged in users can chat in channel chat rooms
+  + Auto-scrolling chat which displays username/messages
+  + Logged out users can see messages, but are redirected to login when attempting to send a message
 
-### 4. Real-time group chat rooms (05/01/2020, 2 days)
-  + Logged in users can chat in channel chat rooms (authenticated connections)
-
-### 5. VOD upload (05/03/2020, 2 day)
+### 4. VOD upload (05/02/2020, 2 day)
   + Users can upload vods to their channel
-  + Each vod has a chat room
+  + Each vod has an associated chat room
 
-### 6. Live Streaming (05/06/2020, 3 days)
+### 5. Live Streaming (05/05/2020, 3 days)
   + Logged in users with a channel can live stream
+  + Create necessary dashboard functionality to allow users to setup OBS connection
 
-### 7. Searching/Indexing (05/08/2020, 2 days)
+### 6. Searching/Indexing/Following (05/08/2020, 3 days)
+  + Allows users to follow channels
+  + Display followed channels on sidebar
   + Search bar functionality to search for channels
-  + Browsing features
+  + Browsing by category
 
-### 8. Production README (05/08/2020, 0.5 days)
+### 7. Production README (05/08/2020, 0.5 days)
 
 
 Note: Seeding and styling will be done throughout
