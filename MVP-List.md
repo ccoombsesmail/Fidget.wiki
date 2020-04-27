@@ -28,7 +28,7 @@ note: preventing use of features will be added when those feature are implemente
   + Search bar functionality to search for channels
   + Browsing features
 
-### 7. Production README (05/08/2020, 0.5 days)
+### 8. Production README (05/08/2020, 0.5 days)
 
 
 Note: Seeding and styling will be done throughout
