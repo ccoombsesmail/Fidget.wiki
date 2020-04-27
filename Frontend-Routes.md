@@ -55,8 +55,8 @@ Routes:
 
 + `/directory/game/:game_name/livechannels`
    + `LiveChannelsComponent`
-          + `ChannelItemComponent`
+        + `ChannelItemComponent`
 
 + `/directory/game/:game_name/videos/all`
    + `VideoIndexComponent`
-          + `VideoItemComponent`
+        + `VideoItemComponent`
