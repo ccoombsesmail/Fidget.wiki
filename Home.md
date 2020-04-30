@@ -1,4 +1,4 @@
-Welcome to the Fidget.tv wiki!
+Welcome to the Fidget wiki, a clone of the popular streaming platform Twitch
 
 Live site: https://fidget-tv.herokuapp.com/
 
