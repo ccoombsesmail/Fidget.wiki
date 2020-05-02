@@ -2,9 +2,7 @@
 ```javascript
 
 {
-
     entities: {
-
         users: {
             1: {
                 id: 1,
@@ -14,18 +12,15 @@
                 id: 2,
                 username: 'user9000'
             }
-
         }
-
         channels: {
             1: {
                 id: 1,
                 ownerId : 2,
                 totalViews: 9001,
                 totalFollower: 100000,
-                channelLogo: 'images/channelLogo2',
+                logoUrl: '/images/channelLogo2',
                 live: true
-
             }
             2: {
                 id: 2,
@@ -34,12 +29,8 @@
                 totalFollower: 100001,
                 channelLogo: 'images/channelLogo1',
                 live: false
-
             }
-
-
         }
-
         vods: {
             1: {
                 id: 1,
@@ -57,10 +48,7 @@
                 iconUrl: 'images/overwatch.svg',
                 views: 99001
             }
-
         }
-
-
         follows: {
             1: {
                 channelId: 1,
@@ -75,7 +63,6 @@
                 userId: 2,
             }
         }
-
         streams: {
             1: {
                 id: 1,
@@ -85,7 +72,6 @@
                 game: 'Valorant',
                 watching: '1231123'
             }
-
             2: {
                 id: 2,
                 channelId : 1,
@@ -95,10 +81,7 @@
                 watching: '13'
             }
         }
-
-
         chat_rooms: {
-
             1: {
                 id: 1,
                 channelId: 2,
@@ -108,8 +91,6 @@
                 userIds: [1, 23, 2,4,5]
 
             }
-
-            
             2: {
                 id: 2,
                 channelId: 2,
@@ -119,11 +100,7 @@
                 usersIDs: [1,3,4,7]
 
             }
-
-
         }
-
-
         messages: {
             1: {
                 id: 1,
@@ -133,7 +110,6 @@
                 contents: 'Hi Walker',
                 timeStamp: '11:23:12'
             }
-
             2: { 
                 id: 2,
                 chatRoomId: 1,
@@ -142,7 +118,6 @@
                 contents: 'I wonder if Walker will read this?'
                 timeStamp: '11:23:14'
             }
-
             3: { 
                 id: 3,
                 chatRoomId: 1,
@@ -153,11 +128,9 @@
 
             }
         }
-      
     session: {
         currentUserId: 1
     }
-
     ui: {
         modal: false,
         darkMode: true
@@ -165,8 +138,6 @@
     errors: {
         loginAttempt: ["Password is too long and complex. Please make a simpler one"]
     }
-
-
 }   
 
 
