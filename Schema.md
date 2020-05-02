@@ -5,6 +5,8 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
+| `email`        | string    | not null|
+| `dob`        | date| not null |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
@@ -21,7 +23,6 @@
 | `owner_id`        | integer | not null, indexed, foreign key|
 | `total_views`        | integer | not null   |
 | `total_followers`        | integer | not null   |
-| `channel_logo`        | string | not null   |
 | `live`        | boolean| not null   |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
@@ -37,8 +38,7 @@
 | `id`              | integer   | not null, primary key     |
 | `channel_id`      | integer | not null, indexed, foreign key|
 | `title`           | string| not null |
-| `game`      | string| not null |
-| `iconUrl`      | string| not null |
+| `category`      | string| not null |
 | `views`           | integer | not null |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
