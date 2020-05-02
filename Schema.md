@@ -44,7 +44,6 @@
 | `updated_at`      | datetime  | not null                  |
 
 + `channel_id` references `channels`
-+ index on `channel_id, unique: true`
 
 
 ## `follows`
